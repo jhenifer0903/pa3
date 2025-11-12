@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto</title>
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="shortcut icon" href="imagenes/favicon.png" type="image/x-icon">   
+</head>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+</style>
+<body class="contacto">
+    <div id="contenedor">
+        <header>
+            <h3><a href="https://www.starbucks.pe/ecommerce" target="_blank">Starbucks</a></h3>
+        </header>
+        <nav id="menu">
+            <ul>
+                <li><a href="index.html"><i class="fa-solid fa-mug-saucer"></i>INICIO</a></li>
+                <li ><a href="nosotros.html"><i class="fa-duotone fa-solid fa-people-group"></i></i>NOSOTROS</a></li>
+                <li><a href="blog.html"><i class="fa-regular fa-newspaper"></i>BLOG</a></li>
+                <li><a href="galeria.html"><i class="fa-solid fa-images"></i>GALERIA</a></li>
+                <li><a href="videos.html"><i class="fa-solid fa-video"></i>VIDEOS</a></li>
+                <li style="border-bottom: 2px solid #036635;"><a href="contacto.html"><i class="fa-solid fa-address-book"></i></i>CONTACTO</a></li>
+            </ul>
+        </nav>
+        <div class="gridcontacto">            
+            <div id="tabla">
+               <table>
+                <tr>
+                    <th colspan="2" class="ttitle">Información de Contacto</th>
+                </tr>
+                <tr>
+                    <th>Dirección:</th>
+                    <td>Av. Paseo de la República 144, Lima 15001</td>
+                </tr>
+                <tr>
+                    <th>Teléfono:</th>
+                    <td>(01)505-0050 | (COD)779-009</td>
+                </tr>
+                <tr>
+                    <th>Email:</th>
+                    <td>atencionalcliente@starbucks.pe</td>
+                </tr>
+                <tr>
+                    <th colspan="2" class="ttitle">Horario de atención</th>
+                </tr>
+                <tr>
+                    <th>Área de Ventas:</th>
+                    <td>Lunes a Domingo 8am - 11pm</td>
+                </tr>
+               </table>
+               <br>
+               <div id="contactoimg"><img src="imagenes/contacto.jpg" alt=""></div>
+            </div>
+            <div id="formulario">
+                <strong><h3>Déjanos tu comentario</h3></strong> <br>
+                <form method="get">
+                    <label>Nombre y Apellido</label><br><input type="text" name="nombre"><br>
+                    <label>Celular*</label><br> <input type="tel" name="Celular" placeholder="999999999" maxlength="9" required><br>
+                    <label>Correo electrónico*</label><br> <input type="email" name="Correo" placeholder="example: nombre@hotmail.com" required><br>
+                    <label>RUC (Opcional)</label><br> <input type="text" name="RUC"><br>
+                    <label>Mensaje</label><br> 
+                    <textarea name="Mensaje" placeholder="Detalle tu experiencia a continuación como punto de inicio."></textarea><br><br>
+                    <div id="boton">
+                        <input type="submit" value="ENVIAR">  
+                    </div>
+                </form>
+            </div>
+            <div id="mapa">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d62439.78182358584!2d-77.1218804895009!3d-12.010000946748006!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1sstarbucks!5e0!3m2!1ses!2spe!4v1762917073162!5m2!1ses!2spe" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+        <footer>
+            <p>Síguenos en nuestras redes sociales:</p>
+            <div class="redes">
+                <ul>
+                    <div><li><a href="https://x.com/starbucksperu/with_replies" target="_blank"><i class="fa-brands fa-x-twitter"></i></a></li></div>
+                    <div><li><a href="https://www.facebook.com/starbucksperu/" target="_blank"><i class="fa-brands fa-facebook-f"></i></a></li></div>
+                    <div><li><a href="https://www.instagram.com/starbuckspe" target="_blank"><i class="fa-brands fa-instagram"></i></a></li></div>
+                    <div><li><a href="https://www.tiktok.com/@starbucks.peru" target="_blank"><i class="fa-brands fa-tiktok"></i></a></li></div>
+                </ul>
+            </div>
+        </footer>            
+    </div>
+</body>
+</html>
